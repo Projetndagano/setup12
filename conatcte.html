@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Développement d'applications mobiles sur mesure">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+    <title>Développement d'Applications Mobiles</title>
+    <link rel="stylesheet" href="contacts.css">
+    <link rel="icon" href="notre_logo.jpg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<style>
+    .skiptranslate > iframe { 
+  height: 0 !important;
+  border-style: none;
+  box-shadow: none;
+}
+.goo-te-banner-frame{
+    display:none!important;
+}
+.goog-te-ftx{
+    display:none;
+}
+</style>
+</head>
+<body>
+    <!-- En-tête -->
+    <header>
+        <div class="logo">
+            <h1>VickyWork</h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li id="hideOnMobile"><a href="index.html">Accueil</a></li>
+                  <li id="hideOnMobile"><a href="#apropos">À propos</a></li>
+                <li id="hideOnMobile"><a href="#services">Services</a></li>
+                <li id="hideOnMobile"><a href="#portfolio">Portofolio</a></li>
+              
+                <li STYLE="COLOR:WHITE;" id="lang" ><div data-hide-icons="true" id="google_translate_element"></div></li></div>
+                <li id="menu"><a href="#" class="der" onclick=showSidebar()><svg xmlns="http://www.w3.org/2000/svg" height="29px" viewBox="0 -960 960 960" width="32px" fill="#5f6368" id="menu"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+            </ul>
+            <ul class="sidebar" style="display:none">
+                <li id="close"><a href="#" onclick="hideSidebar();" class="close"><svg xmlns="http://www.w3.org/2000/svg" height="29px" viewBox="0 -960 960 960" width="29px" fill="#5f6368"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+                <li id="list"><a href="index.html" class="anchor">Accueil</a></li>
+                <li id="list"><a href="index.html#services" class="anchor">Services</a></li>
+                <li id="list"><a href="#portfolio" class="anchor">Portfolio</a></li>
+                <li id="list"><a href="index.html#apropos" class="anchor">À propos</a></li>
+          
+                
+               
+            </ul>
+            
+        </nav>
+    </header>
+   <a href="index.html"> <img src="home2.png" alt=""></a>
+ 
+  <!-- Contact -->
+    <section id="contact">
+        <h2>Contactez-nous</h2>
+        <form id="contact-form">
+            <label for="name">Nom</label>
+            <input type="text" name="name" id="name" required>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required>
+            <label for="message">Message</label>
+            <textarea name="message" id="message"  required></textarea>
+            <button type="submit" >Envoyer</button>
+        </form>
+        <p class="paragraphe">Message envoye avec succes</p>
+    </section>
+   
+   
+    <!-- Pied de page -->
+    <footer>
+        <ul>
+            <li><a href="https://facebook.com/Victoire Namegabe" target="_blank">Facebook</a></li>
+            <li><a href="https://instagram.com/..." target="_blank">Instagram</a></li>
+            <li><a href="https://linkedin.com/..." target="_blank">LinkedIn</a></li>
+        </ul>
+        <p>&copy; 2024 VickyWork</p>
+    </footer>
+
+    <!-- Chargement des modules JS -->
+    <script src="visits.js"></script>
+    <script src="downloads.js"></script>
+    <script src="contacts.js"></script>
+    <script src="sidebar.js"></script>
+    <script src="langue.js"></script>
+    <script src="sticky.js"></script>
+  <script src="message.js"></script>
+     <script src="swiper.js"></script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
